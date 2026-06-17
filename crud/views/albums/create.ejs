@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Create album</title>
+    <link rel="stylesheet" href="/assets/dist/style.min.css">
+</head>
+<body>
+<div class="container">
+
+    <nav>
+        <a href="/posts">Posts</a> |
+        <a href="/albums">Albums</a>
+    </nav>
+
+    <h1>Create new album</h1>
+
+    <form action="/albums/create" method="post">
+        <p>
+            <label>Title:
+                <input type="text" name="title" required>
+            </label>
+        </p>
+
+        <p>
+            <label>Artist:
+                <input type="text" name="artist" required>
+            </label>
+        </p>
+
+        <p>
+            <label>Year:
+                <input type="number" name="year" required>
+            </label>
+        </p>
+
+        <p>
+            <button type="submit">Save</button>
+        </p>
+    </form>
+
+    <p><a href="/albums">Back to albums</a></p>
+
+</div>
+</body>
+</html>

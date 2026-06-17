@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title><%= album.title %></title>
+    <link rel="stylesheet" href="/assets/dist/style.min.css">
+</head>
+<body>
+<div class="container">
+
+    <nav>
+        <a href="/posts">Posts</a> |
+        <a href="/albums">Albums</a>
+    </nav>
+
+    <h1><%= album.title %></h1>
+
+    <p><strong>Artist:</strong> <%= album.artist %></p>
+    <p><strong>Year:</strong> <%= album.year %></p>
+
+    <p>
+        <a href="/albums/<%= album.id %>/edit">Edit</a>
+    </p>
+
+    <p>
+        <a href="/albums">Back to albums</a>
+    </p>
+
+</div>
+</body>
+</html>
