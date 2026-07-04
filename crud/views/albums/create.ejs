@@ -1,46 +1,27 @@
-<!DOCTYPE html>
-<html lang="pl">
-<head>
-    <meta charset="UTF-8">
-    <title>Create album</title>
-    <link rel="stylesheet" href="/assets/dist/style.min.css">
-</head>
-<body>
-<div class="container">
+<h1>Create new album</h1>
 
-    <nav>
-        <a href="/posts">Posts</a> |
-        <a href="/albums">Albums</a>
-    </nav>
+<form action="/albums/create" method="post" class="edit-form">
+    <div class="form-group">
+        <label>Title:
+            <input type="text" name="title" required>
+        </label>
+    </div>
 
-    <h1>Create new album</h1>
+    <div class="form-group">
+        <label>Artist:
+            <input type="text" name="artist" required>
+        </label>
+    </div>
 
-    <form action="/albums/create" method="post">
-        <p>
-            <label>Title:
-                <input type="text" name="title" required>
-            </label>
-        </p>
+    <div class="form-group">
+        <label>Year:
+            <input type="number" name="year" required>
+        </label>
+    </div>
 
-        <p>
-            <label>Artist:
-                <input type="text" name="artist" required>
-            </label>
-        </p>
+    <p>
+        <button type="submit">Save</button>
+    </p>
+</form>
 
-        <p>
-            <label>Year:
-                <input type="number" name="year" required>
-            </label>
-        </p>
-
-        <p>
-            <button type="submit">Save</button>
-        </p>
-    </form>
-
-    <p><a href="/albums">Back to albums</a></p>
-
-</div>
-</body>
-</html>
+<p><a href="/albums">Back to albums</a></p>
